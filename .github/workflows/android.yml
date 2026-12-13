@@ -15,8 +15,6 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - uses: gradle/actions/setup-gradle@v4
-
       - name: Build APK
         run: gradle assembleDebug
 
@@ -25,4 +23,3 @@ jobs:
         with:
           name: NumberFinderPro-APK
           path: app/build/outputs/apk/debug/app-debug.apk
-          
